@@ -1,0 +1,190 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 40px 16px;
+  color: #111827;
+}
+
+.container {
+  max-width: 560px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 28px;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #111827;
+}
+
+select {
+  padding: 10px 10px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 13px;
+  min-height: 18px;
+  margin: 8px 0 0;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.filter-group {
+  display: flex;
+  gap: 6px;
+}
+
+.filter-btn {
+  background-color: #e2e8f0;
+  color: #1e293b;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.filter-btn:hover {
+  background-color: #cbd5e1;
+}
+
+.filter-btn.aktif {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+#sisa-tugas {
+  font-size: 13px;
+  color: #64748b;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tugas-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.judul-tugas {
+  font-size: 15px;
+  word-break: break-word;
+}
+
+.selesai {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.prioritas-sedang {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.prioritas-penting {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.prioritas-mendesak {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.aksi-group {
+  display: flex;
+  gap: 6px;
+}
+
+.btn-kecil {
+  padding: 7px 12px;
+  font-size: 13px;
+}
+
+.btn-edit {
+  background-color: #0f766e;
+}
+
+.btn-edit:hover {
+  background-color: #115e59;
+}
+
+.btn-hapus {
+  background-color: #ef4444;
+}
+
+.btn-hapus:hover {
+  background-color: #dc2626;
+}
